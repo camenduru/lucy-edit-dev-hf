@@ -219,7 +219,7 @@ with gr.Blocks(title="Lucy Edit - Video Editing with Text", css=css) as demo:
             ["examples/leopard.mp4",  "make the leopard into a lion"],
             ["examples/woman.mp4", "make the woman's coat blue"],
         ],
-        inputs=[video_path, prompt],
+        inputs=[video_input, prompt],
         outputs=video_output,
         fn=process_video,
         cache_examples="lazy",
