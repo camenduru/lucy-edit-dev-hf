@@ -134,7 +134,16 @@ css = '''
 .fillable{max-width: 900px !important}
 '''
 with gr.Blocks(title="Lucy Edit - Video Editing with Text", css=css) as demo:
-    gr.Markdown(f"""# 🎬 Lucy Edit - AI Video Editing""")
+    gr.HTML(f"""<p align="center">
+  <img src="https://huggingface.co/decart-ai/Lucy-Edit-Dev/resolve/main/assets/logo.png" width="550" alt="Lucy Edit Dev Logo"/>
+</p>
+
+<p align="center">
+  🧪 <a href="https://github.com/DecartAI/lucy-edit-comfyui"><b>GitHub</b></a>
+  &nbsp;|&nbsp; 📖 <a href="https://platform.decart.ai">Playground</a>
+  &nbsp;|&nbsp; 📑 <a href="#">arXiv (Coming soon)</a>
+  &nbsp;|&nbsp; 💬 <a href="https://discord.gg/decart">Discord</a>
+</p>""")
     
     with gr.Row():
         with gr.Column(scale=1):
