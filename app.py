@@ -131,7 +131,7 @@ def process_video(
     return output_path
 
 css = '''
-.fillable{max-width: 900px !important}
+.fillable{max-width: 1100px !important}
 '''
 with gr.Blocks(title="Lucy Edit - Video Editing with Text", css=css) as demo:
     gr.HTML(f"""<p align="center">
