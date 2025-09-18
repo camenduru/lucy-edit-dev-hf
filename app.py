@@ -130,8 +130,10 @@ def process_video(
     progress(1.0, desc="Complete!")
     return output_path
 
-# Create Gradio interface
-with gr.Blocks(title="Lucy Edit - Video Editing with Text") as demo:
+css = '''
+.fillable{max-width: 900px !important}
+'''
+with gr.Blocks(title="Lucy Edit - Video Editing with Text", css=css) as demo:
     gr.Markdown(f"""# 🎬 Lucy Edit - AI Video Editing""")
     
     with gr.Row():
