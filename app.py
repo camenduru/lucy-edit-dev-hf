@@ -83,11 +83,8 @@ def process_video(
         # Calculate dimensions
         if auto_resize:
             width, height = calculate_resolution(original_width, original_height)
-            gr.Info(f"Auto-resized from {original_width}x{original_height} to {width}x{height} (preserving aspect ratio)")
         else:
             width, height = manual_width, manual_height
-            if abs((original_width/original_height) - (width/height)) > 0.1:
-                gr.Warning(f"Output aspect ratio ({width}x{height}) differs significantly from input ({original_width}x{original_height}). Video may appear stretched.")
     else:
         raise gr.Error("Could not load video or video is empty")
     
@@ -105,7 +102,6 @@ def process_video(
     
     # Ensure we have the right number of frames
     if len(video) < num_frames:
-        gr.Warning(f"Video has only {len(video)} frames, using all available frames.")
         num_frames = len(video)
     
     # Generate edited video
