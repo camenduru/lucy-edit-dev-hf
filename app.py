@@ -59,7 +59,7 @@ def calculate_resolution(input_width, input_height, min_dimension=480, max_dimen
         return round_to_16(new_width), round_to_16(new_height)
 
 
-@spaces.GPU(duration=90)
+@spaces.GPU(duration=120)
 def process_video(
     video_path,
     prompt,
