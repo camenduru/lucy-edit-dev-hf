@@ -1,4 +1,4 @@
-git+https://github.com/huggingface/diffusers.git
+git+https://github.com/huggingface/diffusers.git@8c72cd12ee65e420c86a0724f0182f966f339a7e
 transformers
 accelerate
 safetensors
