@@ -159,7 +159,7 @@ with gr.Blocks(title="Lucy Edit - Video Editing with Text", css=css) as demo:
             )
             
             with gr.Accordion("Advanced Settings", open=False):
-                enhance_prompt = gr.Checkbox("Enhance Prompt")
+                enhance_prompt = gr.Checkbox(label="Enhance Prompt", value=True)
                 
                 negative_prompt = gr.Textbox(
                     label="Negative Prompt (optional)",
