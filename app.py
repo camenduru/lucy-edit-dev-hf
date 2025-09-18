@@ -135,7 +135,7 @@ css = '''
 '''
 with gr.Blocks(title="Lucy Edit - Video Editing with Text", css=css) as demo:
     gr.HTML(f"""<p align="center">
-  <img src="https://huggingface.co/decart-ai/Lucy-Edit-Dev/resolve/main/assets/logo.png" width="550" alt="Lucy Edit Dev Logo"/>
+  <img src="https://huggingface.co/decart-ai/Lucy-Edit-Dev/resolve/main/assets/logo.png" width="480" style="margin-top: -25px" alt="Lucy Edit Dev Logo"/>
 </p>
 
 <p align="center">
