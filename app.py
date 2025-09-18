@@ -139,7 +139,8 @@ with gr.Blocks(title="Lucy Edit - Video Editing with Text", css=css) as demo:
 </p>
 
 <p align="center">
-  🧪 <a href="https://github.com/DecartAI/lucy-edit-comfyui"><b>GitHub</b></a>
+  🤗 <a href="https://github.com/DecartAI/lucy-edit-comfyui"><b>Model</b></a>
+  &nbsp;|&nbsp; 🧪 <a href="https://github.com/DecartAI/lucy-edit-comfyui"><b>ComfyUI</b></a>
   &nbsp;|&nbsp; 📖 <a href="https://platform.decart.ai">Playground</a>
   &nbsp;|&nbsp; 📑 <a href="#">arXiv (Coming soon)</a>
   &nbsp;|&nbsp; 💬 <a href="https://discord.gg/decart">Discord</a>
