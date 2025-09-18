@@ -202,7 +202,7 @@ with gr.Blocks(title="Lucy Edit - Video Editing with Text", css=css) as demo:
                     info="Higher values follow the prompt more strictly"
                 )
             
-            generate_btn = gr.Button("🎨 Generate Edited Video", variant="primary")
+            generate_btn = gr.Button("Edit Video", variant="primary")
             
         with gr.Column(scale=1):
             video_output = gr.Video(label="Edited Video")
