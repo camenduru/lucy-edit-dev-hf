@@ -64,6 +64,7 @@ def process_video(
     video_path,
     prompt,
     negative_prompt="",
+    enhance_prompt=True,
     num_frames=81,
     auto_resize=True,
     manual_height=480,
@@ -73,6 +74,10 @@ def process_video(
 ):
     # Load and preprocess video
     progress(0.2, desc="Loading video...")
+
+    if(enhance_prompt):
+        #add here the prompt enhancement API call
+        pass
     
     # Get video dimensions
     temp_video = load_video(video_path)
@@ -154,6 +159,8 @@ with gr.Blocks(title="Lucy Edit - Video Editing with Text", css=css) as demo:
             )
             
             with gr.Accordion("Advanced Settings", open=False):
+                enhance_prompt = gr.Checkbox("Enhance Prompt")
+                
                 negative_prompt = gr.Textbox(
                     label="Negative Prompt (optional)",
                     placeholder="Describe what you DON'T want in the video...",
@@ -223,6 +230,7 @@ with gr.Blocks(title="Lucy Edit - Video Editing with Text", css=css) as demo:
             video_input,
             prompt,
             negative_prompt,
+            enhance_prompt,
             num_frames,
             auto_resize,
             manual_height,
