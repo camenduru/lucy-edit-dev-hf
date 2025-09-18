@@ -147,8 +147,7 @@ with gr.Blocks(title="Lucy Edit - Video Editing with Text") as demo:
             prompt = gr.Textbox(
                 label="Edit Prompt",
                 placeholder="Describe what you want to change in the video...",
-                lines=3,
-                placeholder="Change the apron and blouse to a classic clown costume"
+                lines=3
             )
             
             with gr.Accordion("Advanced Settings", open=False):
