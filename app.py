@@ -213,7 +213,7 @@ with gr.Blocks(title="Lucy Edit - Video Editing with Text", css=css) as demo:
         with gr.Column(scale=1):
             video_output = gr.Video(label="Edited Video")
 
-        gr.Examples(
+    gr.Examples(
         examples=[
             ["examples/man_walking.mp4", "make the man into an alien"],
             ["examples/leopard.mp4",  "make the leopard into a lion"],
