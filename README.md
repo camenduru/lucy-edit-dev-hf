@@ -1,12 +1,13 @@
 ---
 title: Lucy Edit Dev
-emoji: 🏃
+emoji: ✂️🎥
 colorFrom: blue
 colorTo: green
 sdk: gradio
 sdk_version: 5.46.0
 app_file: app.py
 pinned: false
+short_description: Video editing with a prompt
 ---
 
 Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
